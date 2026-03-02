@@ -1,0 +1,92 @@
+.menu {
+    background: var(--bg-dark);
+}
+
+.section-padding {
+    padding: 8rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.section-title h2 {
+    font-size: 3rem;
+    color: var(--primary-gold);
+    margin-bottom: 0.5rem;
+}
+
+.title-underline {
+    width: 80px;
+    height: 3px;
+    background: var(--primary-gold);
+    margin: 0 auto;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 3rem;
+}
+
+.menu-category h3 {
+    font-size: 1.8rem;
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+    border-bottom: 2px solid rgba(212, 175, 55, 0.2);
+    padding-bottom: 0.5rem;
+}
+
+.menu-item {
+    margin-bottom: 2.5rem;
+    position: relative;
+    padding-left: 1rem;
+    border-left: 2px solid transparent;
+    transition: var(--transition);
+}
+
+.menu-item:hover {
+    border-left: 2px solid var(--primary-gold);
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.item-header h4 {
+    font-size: 1.2rem;
+    color: var(--primary-gold);
+    letter-spacing: 1px;
+}
+
+.price {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.menu-item p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.item-tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    background: rgba(212, 175, 55, 0.2);
+    color: var(--primary-gold);
+    padding: 0.2rem 0.6rem;
+    border-radius: 50px;
+    margin-top: 0.5rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+@media (max-width: 480px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
